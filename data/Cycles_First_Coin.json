@@ -7,8 +7,8 @@
     "verification": "https://youtu.be/SEk_SI6HJAM",
     "percentToQualify": "100",
     "length": "0m:13s",
-    "enjoyment": "5.6/10",
-    "victors": "13",
+    "enjoyment": "5.81/10",
+    "victors": "14",
     "tags": "Short, Timings, Ball",
     "pack": "Cycles Coin Pack",
     "records": [
@@ -84,6 +84,12 @@
             "link": "https://youtu.be/lo1fucY-4cs",
             "percent": 100,
             "cc": "CBF"
+        },
+        {
+            "user": "SpaceStick11 60",
+            "link": "https://www.youtube.com/shorts/O7GaG9X8yTM",
+            "percent": 100,
+            "cc": "COS"
         }
     ]
 }
