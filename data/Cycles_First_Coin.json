@@ -7,8 +7,8 @@
     "verification": "https://youtu.be/SEk_SI6HJAM",
     "percentToQualify": "100",
     "length": "0m:13s",
-    "enjoyment": "5.81/10",
-    "victors": "14",
+    "enjoyment": "5.65/10",
+    "victors": "15",
     "tags": "Short, Timings, Ball",
     "pack": "Cycles Coin Pack",
     "records": [
@@ -90,6 +90,12 @@
             "link": "https://www.youtube.com/shorts/O7GaG9X8yTM",
             "percent": 100,
             "cc": "COS"
+        },
+        {
+            "user": "Bugles 240",
+            "link": "https://www.youtube.com/watch?v=2aD7XZc7NmM",
+            "percent": 100,
+            "cc": "CBF"
         }
     ]
 }
