@@ -7,8 +7,8 @@
     "verification": "https://www.youtube.com/watch?v=CGkWG4mlPTQ",
     "percentToQualify": 100,
     "length": "0m:18s",
-    "enjoyment": "6/10",
-    "victors": "6",
+    "enjoyment": "6.29/10",
+    "victors": "7",
     "tags": "Short, Fast Paced, Wave",
         "records": [
             {
@@ -64,6 +64,12 @@
                 "link": "https://medal.tv/games/geometry-dash/clips/nNnUZzGHHKP4NkRCW?invite=cr-MSxHTngsNDMyMzA3MjE0",
                 "percent": 100,
                 "cc": "CBF"
-            }
+            },
+        {
+            "user": "SpaceStick11 60",
+            "link": "https://www.youtube.com/shorts/EV2VsG5ojrU",
+            "percent": 100,
+            "cc": "COS"
+        }
     ]
 }
