@@ -7,8 +7,8 @@
     "verification": "https://youtu.be/SEk_SI6HJAM",
     "percentToQualify": "100",
     "length": "0m:13s",
-    "enjoyment": "5.65/10",
-    "victors": "15",
+    "enjoyment": "5.89/10",
+    "victors": "16",
     "tags": "Short, Timings, Ball",
     "pack": "Cycles Coin Pack",
     "records": [
@@ -94,6 +94,12 @@
         {
             "user": "Bugles 240",
             "link": "https://www.youtube.com/watch?v=2aD7XZc7NmM",
+            "percent": 100,
+            "cc": "CBF"
+        },
+        {
+            "user": "ZoinkButWorse 240",
+            "link": "https://medal.tv/games/geometry-dash/clips/o0UCEyjcEPYO0q07H?invite=cr-MSxtWmUsNjcxNTEyMDk4",
             "percent": 100,
             "cc": "CBF"
         }
