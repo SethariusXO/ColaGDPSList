@@ -8,7 +8,7 @@
     "percentToQualify": "100",
     "length": "0m:15s",
     "enjoyment": "6.06/10",
-    "victors": "11",
+    "victors": "12",
     "tags": "Short, Nerve Control, Wave",
     "records": [
         {
@@ -75,6 +75,12 @@
         {
             "user": "ProjectGeometry 144",
             "link": "https://youtu.be/6o-XFgC_Zy0?is=lppwdvSd3TRqjU5z",
+            "percent": 100,
+            "cc": "COS"
+        },
+        {
+            "user": "SpaceStick11 60",
+            "link": "https://www.youtube.com/shorts/pksyPtCcpcg",
             "percent": 100,
             "cc": "COS"
         }
