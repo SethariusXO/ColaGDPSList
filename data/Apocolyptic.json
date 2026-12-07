@@ -7,8 +7,8 @@
     "verification": "https://youtu.be/CsHdAxyLpVg",
     "percentToQualify": "100",
     "length": "0m:11s",
-    "enjoyment": "5.92/10",
-    "victors": "13",
+    "enjoyment": "6.21/10",
+    "victors": "14",
     "tags": "Short, Timings, Cube",
     "pack": "Old Top 3 Pack",
     "records": [
@@ -84,6 +84,12 @@
             "link": "https://youtu.be/zIIvoyxZtEA",
             "percent": 100,
             "cc": "CBF"
+        },
+        {
+            "user": "SpaceStick11 60",
+            "link": "https://www.youtube.com/shorts/tU8k1CyIUk8",
+            "percent": 100,
+            "cc": "COS"
         }
     ]
 }
