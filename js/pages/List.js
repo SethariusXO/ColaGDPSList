@@ -116,6 +116,9 @@ export default {
                     <p>
                     Average Enjoyment ratings are more accurate the more records are present on a level
                     </p>
+                    <p>
+                    Country and Clans are not required but do contribute to the respective leaderboards if you have accepted records that others in the country/clan don't have.
+                    </p>
                 </div>
             </div>
         </main>
