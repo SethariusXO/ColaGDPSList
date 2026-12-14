@@ -119,6 +119,7 @@ export default {
                     <p>
                     Country and Clans are not required but do contribute to the respective leaderboards if you have accepted records that others in the country/clan don't have.
                     </p>
+                    <p class="type-label-lg">To Manage a Clan, <a href="https://forms.gle/Ru9KqgYWZnbJUb9o6" target="_blank">Click Here!</a></p>
                 </div>
             </div>
         </main>
