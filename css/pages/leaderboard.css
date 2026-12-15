@@ -143,12 +143,6 @@
 .leaderboard-container {
     background-color: var(--color-background);
     color: var(--color-on-background);
-    display: inline;
-    grid-template-columns: minmax(24rem, 2fr) 3fr;
-    grid-template-rows: max-content 1fr;
-    column-gap: 3rem;
-    max-width: 125rem;
-    margin: 0 auto;
 }
 .leaderboard-container button {
     height: 30px;
