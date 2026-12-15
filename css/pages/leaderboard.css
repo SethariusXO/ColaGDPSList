@@ -145,7 +145,7 @@
     color: var(--color-on-background);
 }
 .leaderboard-container button {
-    font-size: 30px
+    font-size: 30px;
 }
 .leaderboard-container a {
     padding: 5rem;
