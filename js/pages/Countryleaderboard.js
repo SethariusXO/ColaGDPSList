@@ -24,16 +24,13 @@ export default {
                 </div>
           <div class="australia-container">
             <div class="australia">
-                        <p>61 Demons Beaten</p>
-                        <p>5861 Points</p>
-                        <p>Hardest:</p>
-                        <p>#2 anger</p>
+                        <h4>61 Demons Beaten</h4>
+                        <h4>5861 Points</h4>
+                        <h4>#2 anger</h4>
+                        <h4>1 Member</h4>
                     </div>
                  </div>
                       <div class="meta-container">
-                          <div class="meta">
-                              <h1>Country Leaderboard</h1>
-                            </div>
                     </div>
               </main>
     `,
