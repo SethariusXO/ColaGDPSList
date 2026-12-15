@@ -31,6 +31,9 @@ export default {
                     </div>
                  </div>
                       <div class="meta-container">
+                          <div class="meta">
+                              <h1>Country Leaderboard</h1>
+                            </div>
                     </div>
               </main>
     `,
