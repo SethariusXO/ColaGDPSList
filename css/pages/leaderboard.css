@@ -150,10 +150,13 @@
 }
 .leaderboard-container users {
     padding-left: 5rem;
+    max-width: 10rem;
 }
 .leaderboard-container countries {
     padding-left: 5rem;
+    max-width: 10rem;
 }
 .leaderboard-container clans {
     padding-left: 5rem;
+    max-width: 10rem;
 }
