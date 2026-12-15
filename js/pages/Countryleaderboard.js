@@ -22,6 +22,7 @@ export default {
                         </td>
                     </tr>
                 </div>
+            </table>
           <div class="australia-container">
             <div class="australia">
                         <h4>61 Demons Beaten</h4>
