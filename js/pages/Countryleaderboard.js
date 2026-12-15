@@ -26,7 +26,7 @@ export default {
                         </td>
                         <td>
                             <h3>#4</h3>
-                            <h3>Malaysia [MAS]</h3>
+                            <h3>Malaysia [🇲🇾]</h3>
                         </td>
                         <td>
                             <h3>#5</h3>
