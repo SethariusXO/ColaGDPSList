@@ -7,8 +7,8 @@
     "verification": "https://www.youtube.com/watch?v=wZ9f95m62ZM",
     "percentToQualify": 58,
     "length": "0m:21s",
-    "enjoyment": "6/10",
-    "victors": "1",
+    "enjoyment": "6.33/10",
+    "victors": "2",
     "tags": "Medium, Timings, Ship, Wave",
         "records": [
         {
@@ -16,6 +16,12 @@
             "link": "https://www.youtube.com/watch?v=lCVFSV5tJKs&t=390s",
             "percent": 100,
             "cc": "CBF"
-        }
+        },
+            {
+                "user": "🇳🇱 [MEOW] cheesedude 180",
+                "link": "https://medal.tv/games/geometry-dash/clips/o7XfKOB0WoaQgCMBa?invite=cr-MSxVZjEsNDMyMzA3MjE0",
+                "percent": 100,
+                "cc": "CBF"
+            }
     ]
 }
