@@ -31,17 +31,6 @@ export default {
             <Spinner></Spinner>
         </main>
         <main v-else class="page-leaderboard-container">
-        <div class="leaderboard-container">
-                    <table class="leaderboards">
-                        <tr>
-                            <td class="users">
-                            <button @click="selected = user">
-                                <p class="type-label-lg>Users </p>
-                            </button>
-                            </td>
-                        </tr>
-                    </table>
-                </div>
             <div class="page-leaderboard">
                 <div class="error-container">
                     <p class="error" v-if="err.length > 0">
