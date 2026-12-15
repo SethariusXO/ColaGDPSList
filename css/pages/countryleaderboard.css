@@ -10,7 +10,7 @@
 }
 .country-container .page-countryleaderboard {
     padding: 5rem;
-.country-container .page-countryleaderboard p {
+.country-container .page-countryleaderboard .one {
     padding: 5rem;
     font-size: 30px;
 }
