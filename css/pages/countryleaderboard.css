@@ -16,5 +16,5 @@
 }
 .country-container .australia-container .australia h4 {
     padding: 1rem;
-    display: inline;
+    display: inline-block;
 }
