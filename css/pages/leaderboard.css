@@ -149,4 +149,8 @@
 }
 .leaderboard-container a {
     padding: 5rem;
+        font-size: 30px;
+}
+.leaderboard-container a:hover {
+    text-decoration: underline;
 }
