@@ -24,3 +24,6 @@
     padding: 1rem;
     display: inline-block;
 }
+.country-container .meta-container {
+    max-width: 300px;
+}
