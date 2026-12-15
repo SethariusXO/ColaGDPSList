@@ -22,7 +22,6 @@ export default {
                         </td>
                     </tr>
                 </div>
-            </div>
           <div class="australia-container">
             <div class="australia">
                         <p>61 Demons Beaten</p>
