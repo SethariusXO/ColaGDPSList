@@ -22,16 +22,10 @@ export default {
             </div>
           <div class="australia-container">
             <div class="australia">
-                        <h2>61 Demons Beaten</h2>
-                        <h3>5861 Points</h3>
-                        <table class="stats">
-                            <tr>
-                                <td class="hardest">
-                                <h1>Hardest:</h1>
-                                    <p>#2 anger</p>
-                                </td>
-                            </tr>
-                        </table>
+                        <p>61 Demons Beaten</p>
+                        <p>5861 Points</p>
+                        <p>Hardest:</p>
+                        <p>#2 anger</p>
                     </div>
                  </div>
                       <div class="meta-container">
