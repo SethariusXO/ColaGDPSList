@@ -37,6 +37,17 @@ export default {
                         Leaderboard may be incorrect, as the following levels could not be loaded: {{ err.join(', ') }}
                     </p>
                 </div>
+                <div class="leaderboard-container">
+                    <table class="leaderboards">
+                        <tr>
+                            <td class="users">
+                            <button @click="selected = user">
+                                <p class="type-label-lg>Users </p>
+                            </button>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
                 <div class="board-container">
                     <table class="board">
                         <tr v-for="(ientry, i) in leaderboard">
