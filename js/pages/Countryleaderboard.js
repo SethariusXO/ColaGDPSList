@@ -26,8 +26,8 @@ export default {
                         <h1>#1</h1>
                         <h2>64 Beaten In Total</h2>
                         <h3>175.00 Points</h3>
-                        <table class="table">
-                            <tr v-for="score in entry.verified">
+                        <table class="stats">
+                            <tr>
                                 <td class="rank">
                                     <p>#2   </p>
                                 </td>
