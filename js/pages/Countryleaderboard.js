@@ -8,21 +8,19 @@ export default {
         <main v-if="loading">
             <Spinner></Spinner>
         </main>
-        <main v-else class="page-countryleaderboard-container">
+        <main v-else class="country-container">
           <div class="page-countryleaderboard">
-            </div>
-          <div class="country-container">
-            <table class="countries">
+          <table class="countries">
               <tr>
                 <td class="user" :class="{ 'active': selected == i }">
-                                <button @click="selected = i">
-                                    <p class="type-label-lg">Australia</p>
-                            </td>
-                        </tr>
-                      </table>
-                    </div>
-                    <div class="australia-container">
-                    <div class="australia">
+                  <button @click="selected = i">
+                    <p class="type-label-lg">Australia</p>
+                 </td>
+             </tr>
+          </table>
+            </div>
+          <div class="australia-container">
+            <div class="australia">
                         <h1>#1</h1>
                         <h2>64 Beaten In Total</h2>
                         <h3>175.00 Points</h3>
@@ -36,6 +34,10 @@ export default {
                                 </td>
                             </tr>
                         </table>
-                          </main>
+                    </div>
+                 </div>
+                      <div class="meta-container">
+                    </div>
+              </main>
     `,
 }
