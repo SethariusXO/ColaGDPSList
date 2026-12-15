@@ -20,6 +20,10 @@ export default {
                             <h3>#2</h3>
                             <h3>USA [🇺🇸]</h3>
                         </td>
+                        <td>
+                            <h3>#2</h3>
+                            <h3>USA [🇺🇸]</h3>
+                        </td>
                     </tr>
                 </div>
             </table>
@@ -34,6 +38,12 @@ export default {
                         <h4>21 Demons Beaten</h4>
                         <h4>1727 Points</h4>
                         <h4>#9 seth never clear</h4>
+                        <h4>1 Member</h4>
+                    </div>
+                    <div class="japan">
+                        <h4>13 Demons Beaten</h4>
+                        <h4>887 Points</h4>
+                        <h4>#39 Ichorbath</h4>
                         <h4>1 Member</h4>
                     </div>
                  </div>
