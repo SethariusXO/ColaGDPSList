@@ -12,6 +12,7 @@ export default {
           <div class="page-countryleaderboard">
           <table class="countries">
               <tr>
+                  <p>#1<p>
                 <td class="user" :class="{ 'active': selected == i }">
                   <button @click="selected = i">
                     <p class="type-label-lg">Australia</p>
@@ -21,16 +22,13 @@ export default {
             </div>
           <div class="australia-container">
             <div class="australia">
-                        <h1>#1</h1>
-                        <h2>64 Beaten In Total</h2>
-                        <h3>175.00 Points</h3>
+                        <h2>61 Demons Beaten</h2>
+                        <h3>5861 Points</h3>
                         <table class="stats">
                             <tr>
-                                <td class="rank">
-                                    <p>#2   </p>
-                                </td>
-                                <td class="level">
-                                    <a class="type-label-lg">anger</a>
+                                <td class="hardest">
+                                <h1>Hardest:</h1>
+                                    <p>#2 anger</p>
                                 </td>
                             </tr>
                         </table>
