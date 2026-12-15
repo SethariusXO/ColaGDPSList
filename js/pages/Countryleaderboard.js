@@ -25,7 +25,7 @@ export default {
                     <div class="australia">
                         <h1>#1</h1>
                         <h2>64 Beaten In Total</h2>
-                        <h3>{{ entry.total }} Points</h3>
+                        <h3>175.00 Points</h3>
                         <table class="table">
                             <tr v-for="score in entry.verified">
                                 <td class="rank">
