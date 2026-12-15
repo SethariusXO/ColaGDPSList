@@ -21,6 +21,21 @@ export default {
                         </tr>
                       </table>
                     </div>
+                    <div class="australia-container">
+                    <div class="australia">
+                        <h1>#1</h1>
+                        <h2>64 Beaten In Total</h2>
+                        <h3>{{ entry.total }} Points</h3>
+                        <table class="table">
+                            <tr v-for="score in entry.verified">
+                                <td class="rank">
+                                    <p>#2   </p>
+                                </td>
+                                <td class="level">
+                                    <a class="type-label-lg">anger</a>
+                                </td>
+                            </tr>
+                        </table>
                           </main>
     `,
 }
