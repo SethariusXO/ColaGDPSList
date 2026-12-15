@@ -127,6 +127,8 @@ export default {
                         </div>
                     </div>
                 </div>
+                <div class="leaderboard-container">
+                <button a href="coladl.sethjbomers.workers.dev/#/" class="button">users</button>
             </div>
         </main>
     `,
