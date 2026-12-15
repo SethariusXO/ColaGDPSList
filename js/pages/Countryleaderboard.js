@@ -10,9 +10,17 @@ export default {
         </main>
         <main v-else class="country-container">
           <div class="page-countryleaderboard">\
-              <div class="one">
-                    <h3>#1</h3>
-                    <h3>Australia</h3>
+              <table class="one">
+                    <tr>
+                        <td>
+                            <h3>#1</h3>
+                            <h3>Australia</h3>
+                        </td>
+                        <td>
+                            <h3>#2</h3>
+                            <h3>USA</h3>
+                        </td>
+                    </tr>
                 </div>
             </div>
           <div class="australia-container">
