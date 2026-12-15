@@ -127,10 +127,10 @@ export default {
                         </div>
                     </div>
                 </div>
-                <div class="leaderboard-container">
+            </div>
+            <div class="leaderboard-container">
                     <button a href="coladl.sethjbomers.workers.dev/#/" class="button">users</button>
                 </div>
-            </div>
         </main>
     `,
     computed: {
