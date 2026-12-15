@@ -8,8 +8,11 @@
     max-width: 125rem;
     margin: 0 auto;
 }
+.country-container .page-countryleaderboard {
+    padding: 5rem;
 .country-container .page-countryleaderboard p {
     padding: 5rem;
+    font-size: 30px;
 }
 .country-container .australia-container .australia p {
     padding: 5rem;
