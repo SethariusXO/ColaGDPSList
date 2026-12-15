@@ -148,6 +148,5 @@
     height: 30px;
 }
 .leaderboard-container a {
-    padding-left: 5rem;
-    max-width: 10rem;
+    padding: 5rem;
 }
