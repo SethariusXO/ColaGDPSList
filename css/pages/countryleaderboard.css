@@ -33,6 +33,13 @@
     padding: 2rem;
     display: inline-block;
 }
+.country-container .australia-container .japan {
+    padding-right: 5rem;
+}
+.country-container .australia-container .japan h4 {
+    padding: 2rem;
+    display: inline-block;
+}
 .country-container .meta-container {
     max-width: 300px;
 }
