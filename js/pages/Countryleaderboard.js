@@ -21,8 +21,8 @@ export default {
                             <h3>USA [🇺🇸]</h3>
                         </td>
                         <td>
-                            <h3>#2</h3>
-                            <h3>USA [🇺🇸]</h3>
+                            <h3>#3</h3>
+                            <h3>Japan [🇯🇵]</h3>
                         </td>
                     </tr>
                 </div>
