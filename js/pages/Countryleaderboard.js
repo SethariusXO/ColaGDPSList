@@ -11,7 +11,7 @@ export default {
         <main v-else class="country-container">
           <div class="page-countryleaderboard">\
               <div class="one">
-                    <h3>#1<h3>
+                    <h3>#1</h3>
                     <h3>Australia</h3>
                 </div>
             </div>
