@@ -148,3 +148,12 @@
 .leaderboard-container button {
     height: 30px;
 }
+.leaderboard-container users {
+    padding-left: 5rem;
+}
+.leaderboard-container countries {
+    padding-left: 5rem;
+}
+.leaderboard-container clans {
+    padding-left: 5rem;
+}
