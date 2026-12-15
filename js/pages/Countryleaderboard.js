@@ -24,6 +24,14 @@ export default {
                             <h3>#3</h3>
                             <h3>Japan [🇯🇵]</h3>
                         </td>
+                        <td>
+                            <h3>#4</h3>
+                            <h3>Malaysia [MAS]</h3>
+                        </td>
+                        <td>
+                            <h3>#5</h3>
+                            <h3>Sweden [🇸🇪]</h3>
+                        </td>
                     </tr>
                 </div>
             </table>
@@ -44,6 +52,18 @@ export default {
                         <h4>13 Demons Beaten</h4>
                         <h4>887 Points</h4>
                         <h4>#39 Ichorbath</h4>
+                        <h4>1 Member</h4>
+                    </div>
+                    <div class="malaysia">
+                        <h4>6 Demons Beaten</h4>
+                        <h4>471 Points</h4>
+                        <h4>#29 Nuclear wave</h4>
+                        <h4>1 Member</h4>
+                    </div>
+                    <div class="sweden">
+                        <h4>3 Demons Beaten</h4>
+                        <h4>223 Points</h4>
+                        <h4>#51 Deadlocked</h4>
                         <h4>1 Member</h4>
                     </div>
                  </div>
