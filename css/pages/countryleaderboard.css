@@ -7,7 +7,7 @@
     column-gap: 3rem;
     max-width: 125rem;
 }
-.country-container .page-countryleaderboard {
+.country-container .page-countryleaderboard td {
     padding: 1rem;
     display: grid;
 }
