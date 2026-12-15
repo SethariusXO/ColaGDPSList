@@ -13,6 +13,9 @@
     padding: 1rem;
     display: grid;
 }
+.country-container .page-countryleaderboard h3 {
+    padding-top: 10px;
+}
 .country-container .page-countryleaderboard .one {
     padding: 5rem;
 }
