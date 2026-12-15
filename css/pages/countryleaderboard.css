@@ -6,7 +6,6 @@
     grid-template-rows: max-content 1fr;
     column-gap: 3rem;
     max-width: 125rem;
-    margin: 0 auto;
 }
 .country-container .page-countryleaderboard {
     padding: 5rem;
