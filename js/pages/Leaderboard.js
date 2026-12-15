@@ -39,7 +39,6 @@ export default {
                 </div>
                 <div class="board-container">
                     <table class="board">
-                    <btn @click="selected = hi">
                         <tr v-for="(ientry, i) in leaderboard">
                             <td class="rank">
                                 <p class="type-label-lg">#{{ i + 1 }}.   </p>
