@@ -140,3 +140,7 @@
 .page-leaderboard .meta .editors li a:hover {
     text-decoration: underline;
 }
+.leaderboard-container {
+    background-color: var(--color-background);
+    color: var(--color-on-background);
+}
