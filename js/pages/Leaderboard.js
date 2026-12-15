@@ -129,9 +129,15 @@ export default {
                 </div>
             </div>
             <div class="leaderboard-container">
+                <div class="users">
                     <a href="/#/" class="button">USERS</a>
+                </div>
+                <div class="countries">
                     <a href="/#/roulette" class="button">COUNTRIES</a>
+                </div>
+                <div class="clans">
                     <a href="/#/packs" class="button">CLANS</a>
+                </div>
                 </div>
         </main>
     `,
