@@ -143,8 +143,8 @@
 .leaderboard-container {
     background-color: var(--color-background);
     color: var(--color-on-background);
+    padding-left: 30px;
 }
 .leaderboard-container button {
-    padding-left: 30px;
     height: 30px;
 }
