@@ -147,15 +147,7 @@
 .leaderboard-container button {
     height: 30px;
 }
-.leaderboard-container users {
-    padding-left: 5rem;
-    max-width: 10rem;
-}
-.leaderboard-container countries {
-    padding-left: 5rem;
-    max-width: 10rem;
-}
-.leaderboard-container clans {
+.leaderboard-container a {
     padding-left: 5rem;
     max-width: 10rem;
 }
