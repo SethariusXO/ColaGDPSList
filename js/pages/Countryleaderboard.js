@@ -9,16 +9,11 @@ export default {
             <Spinner></Spinner>
         </main>
         <main v-else class="country-container">
-          <div class="page-countryleaderboard">
-          <table class="countries">
-              <tr>
+          <div class="page-countryleaderboard">\
+              <div class="one">
                   <p>#1<p>
-                <td class="user" :class="{ 'active': selected == i }">
-                  <button @click="selected = i">
                     <p class="type-label-lg">Australia</p>
-                 </td>
-             </tr>
-          </table>
+                </div>
             </div>
           <div class="australia-container">
             <div class="australia">
