@@ -40,6 +40,20 @@
     padding: 2rem;
     display: inline-block;
 }
+.country-container .australia-container .malaysia {
+    padding-right: 5rem;
+}
+.country-container .australia-container .malaysia h4 {
+    padding: 2rem;
+    display: inline-block;
+}
+.country-container .australia-container .sweden {
+    padding-right: 5rem;
+}
+.country-container .australia-container .sweden h4 {
+    padding: 2rem;
+    display: inline-block;
+}
 .country-container .meta-container {
     max-width: 300px;
 }
