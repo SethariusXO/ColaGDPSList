@@ -85,3 +85,10 @@
     padding: 2rem;
     display: inline-block;
 }
+.country-container .australia-container .ireland {
+    padding-right: 5rem;
+}
+.country-container .australia-container .ireland h4 {
+    padding: 2rem;
+    display: inline-block;
+}
