@@ -30,22 +30,26 @@ export default {
                         </td>
                         <td>
                             <h3>#5</h3>
-                            <h3>Japan [🇯🇵]</h3>
+                            <h3>Ireland [🇮🇪]</h3>
                         </td>
                         <td>
                             <h3>#6</h3>
-                            <h3>Egypt [🇪🇬]</h3>
+                            <h3>Japan [🇯🇵]</h3>
                         </td>
                         <td>
                             <h3>#7</h3>
-                            <h3>Malaysia [🇲🇾]</h3>
+                            <h3>Egypt [🇪🇬]</h3>
                         </td>
                         <td>
                             <h3>#8</h3>
-                            <h3>Sweden [🇸🇪]</h3>
+                            <h3>Malaysia [🇲🇾]</h3>
                         </td>
                         <td>
                             <h3>#9</h3>
+                            <h3>Sweden [🇸🇪]</h3>
+                        </td>
+                        <td>
+                            <h3>#10</h3>
                             <h3>Czechia [🇨🇿]</h3>
                         </td>
                     </tr>
@@ -74,6 +78,12 @@ export default {
                         <h4>21 Demons Beaten</h4>
                         <h4>1727 Points</h4>
                         <h4>#9 seth never clear</h4>
+                        <h4>1 Member</h4>
+                    </div>
+                    <div class="ireland">
+                        <h4>16 Demons Beaten</h4>
+                        <h4>1311 Points</h4>
+                        <h4>#18 Quiet Silhouette</h4>
                         <h4>1 Member</h4>
                     </div>
                     <div class="japan">
