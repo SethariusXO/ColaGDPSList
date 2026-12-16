@@ -14,38 +14,72 @@ export default {
                     <tr>
                         <td>
                             <h3>#1</h3>
-                            <h3>Australia [🇦🇺]</h3>
+                            <h3>Netherlands [🇳🇱]</h3>
                         </td>
                         <td>
                             <h3>#2</h3>
-                            <h3>USA [🇺🇸]</h3>
+                            <h3>Australia [🇦🇺]</h3>
                         </td>
                         <td>
                             <h3>#3</h3>
-                            <h3>Japan [🇯🇵]</h3>
+                            <h3>Ukraine [🇺🇦]</h3>
                         </td>
                         <td>
                             <h3>#4</h3>
-                            <h3>Malaysia [🇲🇾]</h3>
+                            <h3>USA [🇺🇸]</h3>
                         </td>
                         <td>
                             <h3>#5</h3>
+                            <h3>Egypt [🇪🇬]</h3>
+                        </td>
+                        <td>
+                            <h3>#6</h3>
+                            <h3>Japan [🇯🇵]</h3>
+                        </td>
+                        <td>
+                            <h3>#7</h3>
+                            <h3>Malaysia [🇲🇾]</h3>
+                        </td>
+                        <td>
+                            <h3>#8</h3>
                             <h3>Sweden [🇸🇪]</h3>
+                        </td>
+                        <td>
+                            <h3>#9</h3>
+                            <h3>Czechia [🇨🇿]</h3>
                         </td>
                     </tr>
                 </div>
             </table>
           <div class="australia-container">
+              <div class="netherlands">
+                        <h4>77 Demons Beaten</h4>
+                        <h4>7569 Points</h4>
+                        <h4>#1 My Inner Hatred</h4>
+                        <h4>1 Member</h4>
+                    </div>
             <div class="australia">
                         <h4>64 Demons Beaten</h4>
                         <h4>5861 Points</h4>
                         <h4>#2 anger</h4>
                         <h4>1 Member</h4>
                     </div>
+                    <div class="ukraine">
+                        <h4>37 Demons Beaten</h4>
+                        <h4>3133 Points</h4>
+                        <h4>#8 OVERTIME</h4>
+                        <h4>1 Member</h4>
+                    </div>
                 <div class="usa">
                         <h4>21 Demons Beaten</h4>
                         <h4>1727 Points</h4>
                         <h4>#9 seth never clear</h4>
+                        <h4>1 Member</h4>
+                    </div>
+                    <div class="egypt">
+                        <h4>14 Demons Beaten</h4>
+                        <h4>968 Points</h4>
+                        <h4>#41 Asta Circles</h4>
                         <h4>1 Member</h4>
                     </div>
                     <div class="japan">
@@ -64,6 +98,12 @@ export default {
                         <h4>3 Demons Beaten</h4>
                         <h4>223 Points</h4>
                         <h4>#51 Deadlocked</h4>
+                        <h4>1 Member</h4>
+                    </div>
+                    <div class="czechia">
+                        <h4>3 Demons Beaten</h4>
+                        <h4>219 Points</h4>
+                        <h4>#32 migraine</h4>
                         <h4>1 Member</h4>
                     </div>
                  </div>
