@@ -66,7 +66,7 @@ export default {
                         <h4>64 Demons Beaten</h4>
                         <h4>5861 Points</h4>
                         <h4>#2 anger</h4>
-                        <h4>1 Member</h4>
+                        <h4>2 Member</h4>
                     </div>
                     <div class="ukraine">
                         <h4>37 Demons Beaten</h4>
