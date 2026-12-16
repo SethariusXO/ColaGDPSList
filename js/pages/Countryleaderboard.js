@@ -119,6 +119,11 @@ export default {
                  </div>
                       <div class="meta-container">
                     </div>
+                    <div class="leaderboard-container">
+                    <a href="/#/" class="button">USERS</a>
+                    <a href="/#/countryleaderboard" class="button">COUNTRIES</a>
+                    <a href="/#/packs" class="button">CLANS</a>
+                </div>
               </main>
     `,
 }
