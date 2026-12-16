@@ -30,11 +30,11 @@ export default {
                         </td>
                         <td>
                             <h3>#5</h3>
-                            <h3>Egypt [🇪🇬]</h3>
+                            <h3>Japan [🇯🇵]</h3>
                         </td>
                         <td>
                             <h3>#6</h3>
-                            <h3>Japan [🇯🇵]</h3>
+                            <h3>Egypt [🇪🇬]</h3>
                         </td>
                         <td>
                             <h3>#7</h3>
@@ -76,16 +76,16 @@ export default {
                         <h4>#9 seth never clear</h4>
                         <h4>1 Member</h4>
                     </div>
+                    <div class="japan">
+                        <h4>17 Demons Beaten</h4>
+                        <h4>1195 Points</h4>
+                        <h4>#39 Ichorbath</h4>
+                        <h4>1 Member</h4>
+                    </div>
                     <div class="egypt">
                         <h4>14 Demons Beaten</h4>
                         <h4>968 Points</h4>
                         <h4>#41 Asta Circles</h4>
-                        <h4>1 Member</h4>
-                    </div>
-                    <div class="japan">
-                        <h4>13 Demons Beaten</h4>
-                        <h4>887 Points</h4>
-                        <h4>#39 Ichorbath</h4>
                         <h4>1 Member</h4>
                     </div>
                     <div class="malaysia">
