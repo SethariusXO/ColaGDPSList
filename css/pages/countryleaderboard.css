@@ -92,3 +92,18 @@
     padding: 2rem;
     display: inline-block;
 }
+.leaderboard-container {
+    background-color: var(--color-background);
+    color: var(--color-on-background);
+    padding-left: 15rem;
+}
+.leaderboard-container button {
+    font-size: 30px;
+}
+.leaderboard-container a {
+    padding: 5rem;
+        font-size: 30px;
+}
+.leaderboard-container a:hover {
+    text-decoration: underline;
+}
