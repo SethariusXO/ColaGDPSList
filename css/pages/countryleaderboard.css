@@ -95,7 +95,6 @@
 .leaderboard-container1 {
     background-color: var(--color-background);
     color: var(--color-on-background);
-    padding-top: 15rem;
 }
 .leaderboard-container1 button {
     font-size: 30px;
