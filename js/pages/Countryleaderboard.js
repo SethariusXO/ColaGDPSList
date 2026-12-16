@@ -53,8 +53,8 @@ export default {
                             <h3>Czechia [🇨🇿]</h3>
                         </td>
                     </tr>
-                </div>
-            </table>
+                </table>
+            </div>
           <div class="australia-container">
               <div class="netherlands">
                         <h4>77 Demons Beaten</h4>
