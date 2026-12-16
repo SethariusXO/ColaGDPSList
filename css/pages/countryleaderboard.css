@@ -92,18 +92,18 @@
     padding: 2rem;
     display: inline-block;
 }
-.leaderboard-container {
+.leaderboard-container1 {
     background-color: var(--color-background);
     color: var(--color-on-background);
     padding-top: 15rem;
 }
-.leaderboard-container button {
+.leaderboard-container1 button {
     font-size: 30px;
 }
-.leaderboard-container a {
+.leaderboard-container1 a {
     padding: 5rem;
         font-size: 30px;
 }
-.leaderboard-container a:hover {
+.leaderboard-container1 a:hover {
     text-decoration: underline;
 }
