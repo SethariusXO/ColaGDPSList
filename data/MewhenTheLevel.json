@@ -7,8 +7,8 @@
     "verification": "https://www.youtube.com/watch?v=T31FgpTv7B8",
     "percentToQualify": "100",
     "length": "1m:28s",
-    "enjoyment": "6.89/10",
-    "victors": "6",
+    "enjoyment": "6.9/10",
+    "victors": "7",
     "tags": "Long, Nerve Control, Overall",
     "records": [
         {
@@ -46,6 +46,12 @@
             "link": "https://medal.tv/games/geometry-dash/clips/nS7fDNO3jCwBmD75O?invite=cr-MSxYU1MsNDMyMzA3MjE0",
             "percent": 100,
             "cc": "CBF"
-        }
+        },
+            {
+                "user": "🇯🇵 [COLA] Yoink 240",
+                "link": "https://www.youtube.com/watch?v=REypv39Ru30",
+                "percent": 100,
+                "cc": "CBF"
+         }
     ]
 }
