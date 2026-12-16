@@ -19,6 +19,13 @@
 .country-container .page-countryleaderboard .one {
     padding: 5rem;
 }
+.country-container .australia-container .netherlands {
+    padding-right: 5rem;
+}
+.country-container .australia-container .netherlands h4 {
+    padding: 2rem;
+    display: inline-block;
+}
 .country-container .australia-container .australia {
     padding-right: 5rem;
 }
@@ -26,10 +33,24 @@
     padding: 2rem;
     display: inline-block;
 }
+.country-container .australia-container .ukraine {
+    padding-right: 5rem;
+}
+.country-container .australia-container .ukraine h4 {
+    padding: 2rem;
+    display: inline-block;
+}
 .country-container .australia-container .usa {
     padding-right: 5rem;
 }
 .country-container .australia-container .usa h4 {
+    padding: 2rem;
+    display: inline-block;
+}
+.country-container .australia-container .egypt {
+    padding-right: 5rem;
+}
+.country-container .australia-container .egypt h4 {
     padding: 2rem;
     display: inline-block;
 }
@@ -56,4 +77,11 @@
 }
 .country-container .meta-container {
     max-width: 300px;
+}
+.country-container .australia-container .czechia {
+    padding-right: 5rem;
+}
+.country-container .australia-container .czechia h4 {
+    padding: 2rem;
+    display: inline-block;
 }
