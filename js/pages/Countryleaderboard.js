@@ -119,7 +119,7 @@ export default {
                  </div>
                       <div class="meta-container">
                     </div>
-                    <div class="leaderboard-container">
+                    <div class="leaderboard-container1">
                     <a href="/#/" class="button">USERS</a>
                     <a href="/#/countryleaderboard" class="button">COUNTRIES</a>
                     <a href="/#/packs" class="button">CLANS</a>
