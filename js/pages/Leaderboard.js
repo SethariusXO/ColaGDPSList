@@ -129,7 +129,7 @@ export default {
                 </div>
             </div>
             <div class="leaderboard-container">
-                    <a href="/#/" class="button">USERS</a>
+                    <a href="/#/leaderboard" class="button">USERS</a>
                     <a href="/#/countryleaderboard" class="button">COUNTRIES</a>
                     <a href="/#/packs" class="button">CLANS</a>
                 </div>
