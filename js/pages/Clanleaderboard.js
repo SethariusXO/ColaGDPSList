@@ -8,9 +8,9 @@ export default {
         <main v-if="loading">
             <Spinner></Spinner>
         </main>
-        <main v-else class="country-container">
-          <div class="page-countryleaderboard">\
-              <table class="one">
+        <main v-else class="clan-container">
+          <div class="page-clanleaderboard">\
+              <table class="two">
                     <tr>
                         <td>
                             <h3>#1</h3>
