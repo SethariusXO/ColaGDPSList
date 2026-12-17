@@ -19,6 +19,10 @@
 .country-container .page-countryleaderboard .one {
     padding: 5rem;
 }
+.country-container .australia-container div {
+    border: 1px;
+    border-colour: red;
+}
 .country-container .australia-container .netherlands {
     padding-right: 5rem;
 }
