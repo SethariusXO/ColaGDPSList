@@ -20,6 +20,18 @@ export default {
                             <h3>#2</h3>
                             <h3>Cola Owners [COLA]</h3>
                         </td>
+                        <td>
+                            <h3>#3</h3>
+                            <h3>Worst Possible Shit Ass [SHIT]</h3>
+                        </td>
+                        <td>
+                            <h3>#4</h3>
+                            <h3>Asta Fried Chicken [AFC]</h3>
+                        </td>
+                        <td>
+                            <h3>#5</h3>
+                            <h3>Overtime [OVT]</h3>
+                        </td>
                     </tr>
                 </table>
             </div>
@@ -40,6 +52,12 @@ export default {
                         <h4>21 Demons Beaten</h4>
                         <h4>1727 Points</h4>
                         <h4><a href="https://www.youtube.com/watch?v=GtOmFHJaveE" target="_blank">#9 seth never clear</a></h4>
+                        <h4>1 Member</h4>
+                    </div>
+                    <div class="afc">
+                        <h4>14 Demons Beaten</h4>
+                        <h4>968 Points</h4>
+                        <h4><a href="https://www.youtube.com/watch?v=_XCWaL3y5tM" target="_blank">#41 Asta Circles</a></h4>
                         <h4>1 Member</h4>
                     </div>
                     <div class="ovt">
