@@ -7,8 +7,8 @@
     "verification": "https://www.youtube.com/watch?v=9e7NDLV0CTE",
     "percentToQualify": 100,
     "length": "0m:17s",
-    "enjoyment": "5.92/10",
-    "victors": "8",
+    "enjoyment": "6.14/10",
+    "victors": "9",
     "tags": "Short, Flow, Ship",
         "records": [
             {
@@ -58,6 +58,12 @@
             "link": "https://www.youtube.com/watch?v=sq0BzjbxM-g",
             "percent": 100,
             "cc": "CBF"
-        }
+        },
+            {
+                "user": "🇨🇿 Tom 165",
+                "link": "https://www.youtube.com/watch?v=IoyRsTc4d8U",
+                "percent": 100,
+                "cc": "COS"
+            }
     ]
 }
