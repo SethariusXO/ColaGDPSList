@@ -38,6 +38,20 @@
     padding: 2rem;
     display: inline-block;
 }
+.clan-container .clanstats-container .shit {
+    padding-right: 5rem;
+}
+.clan-container .clanstats-container .shit h4 {
+    padding: 2rem;
+    display: inline-block;
+}
+.clan-container .clanstats-container .ovt {
+    padding-right: 5rem;
+}
+.clan-container .clanstats-container .ovt h4 {
+    padding: 2rem;
+    display: inline-block;
+}
 .clan-container .meta-container2 {
     background-color: var(--color-background);
     color: var(--color-on-background);
