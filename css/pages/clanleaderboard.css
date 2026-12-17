@@ -45,6 +45,13 @@
     padding: 2rem;
     display: inline-block;
 }
+.clan-container .clanstats-container .afc {
+    padding-right: 5rem;
+}
+.clan-container .clanstats-container .afc h4 {
+    padding: 2rem;
+    display: inline-block;
+}
 .clan-container .clanstats-container .ovt {
     padding-right: 5rem;
 }
