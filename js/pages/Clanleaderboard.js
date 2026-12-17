@@ -55,10 +55,10 @@ export default {
                         <h4>1 Member</h4>
                     </div>
                     <div class="afc">
-                        <h4>14 Demons Beaten</h4>
-                        <h4>968 Points</h4>
-                        <h4><a href="https://www.youtube.com/watch?v=_XCWaL3y5tM" target="_blank">#41 Asta Circles</a></h4>
-                        <h4>1 Member</h4>
+                        <h4>15 Demons Beaten</h4>
+                        <h4>1065 Points</h4>
+                        <h4><a href="https://www.youtube.com/watch?v=W8c4YHxy5r4" target="_blank">#35 HYPERNATION</a></h4>
+                        <h4>2 Members</h4>
                     </div>
                     <div class="ovt">
                         <h4>6 Demons Beaten</h4>
