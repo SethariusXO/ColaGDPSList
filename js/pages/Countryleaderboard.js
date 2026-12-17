@@ -57,8 +57,8 @@ export default {
             </div>
           <div class="australia-container">
               <div class="netherlands">
-                        <h4>77 Demons Beaten</h4>
-                        <h4>7569 Points</h4>
+                        <h4>78 Demons Beaten</h4>
+                        <h4>7721 Points</h4>
                         <h4>#1 My Inner Hatred</h4>
                         <h4>1 Member</h4>
                     </div>
@@ -117,7 +117,7 @@ export default {
                         <h4>1 Member</h4>
                     </div>
                  </div>
-                      <div class="meta-container">
+                      <div class="meta-container1">
                     </div>
                     <div class="leaderboard-container1">
                     <a href="/#/leaderboard" class="button">USERS</a>
