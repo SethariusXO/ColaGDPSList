@@ -36,6 +36,18 @@ export default {
                         <h4><a href="https://www.youtube.com/watch?v=SnA9a2Bq6fk" target="_blank">#2 anger</a></h4>
                         <h4>4 Members</h4>
                     </div>
+                    <div class="shit">
+                        <h4>21 Demons Beaten</h4>
+                        <h4>1727 Points</h4>
+                        <h4><a href="https://www.youtube.com/watch?v=GtOmFHJaveE" target="_blank">#9 seth never clear</a></h4>
+                        <h4>1 Member</h4>
+                    </div>
+                    <div class="ovt">
+                        <h4>6 Demons Beaten</h4>
+                        <h4>376 Points</h4>
+                        <h4><a href="https://www.youtube.com/watch?v=oHfk8WYXEpo" target="_blank">#62 Robtop Circles</a></h4>
+                        <h4>1 Member</h4>
+                    </div>
                  </div>
                       <div class="meta-container2">
                     </div>
