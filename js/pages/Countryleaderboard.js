@@ -122,7 +122,7 @@ export default {
                     <div class="leaderboard-container1">
                     <a href="/#/leaderboard" class="button">USERS</a>
                     <a href="/#/countryleaderboard" class="button">COUNTRIES</a>
-                    <a href="/#/packs" class="button">CLANS</a>
+                    <a href="/#/clanleaderboard" class="button">CLANS</a>
                 </div>
               </main>
     `,
