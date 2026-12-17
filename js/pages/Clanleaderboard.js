@@ -27,13 +27,13 @@ export default {
               <div class="meow">
                         <h4>78 Demons Beaten</h4>
                         <h4>7721 Points</h4>
-                        <h4>#1 My Inner Hatred</h4>
+                        <h4><a href="https://medal.tv/games/geometry-dash/clips/nmZCr1DMLwsLLyrAK?invite=cr-MSw2VUwsODE1Njc4OTQz" target="_blank">#1 My Inner Hatred</a></h4>
                         <h4>1 Member</h4>
                     </div>
             <div class="cola">
                         <h4>64 Demons Beaten</h4>
-                        <h4>5861 Points</h4>
-                        <h4>#2 anger</h4>
+                        <h4>6218 Points</h4>
+                        <h4><a href="https://www.youtube.com/watch?v=SnA9a2Bq6fk" target="_blank">#2 anger</a></h4>
                         <h4>4 Members</h4>
                     </div>
                  </div>
@@ -42,7 +42,7 @@ export default {
                     <div class="leaderboard-container2">
                     <a href="/#/leaderboard" class="button">USERS</a>
                     <a href="/#/countryleaderboard" class="button">COUNTRIES</a>
-                    <a href="/#/packs" class="button">CLANS</a>
+                    <a href="/#/clanleaderboard" class="button">CLANS</a>
                 </div>
               </main>
     `,
