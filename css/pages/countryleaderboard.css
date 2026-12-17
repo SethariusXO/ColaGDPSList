@@ -20,7 +20,8 @@
     padding: 5rem;
 }
 .country-container .australia-container div {
-    border: 1px;
+    border-style: solid;
+    border-width: medium;
     border-color: red;
 }
 .country-container .australia-container .netherlands {
