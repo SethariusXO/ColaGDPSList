@@ -31,7 +31,7 @@ export default {
                         <h4>1 Member</h4>
                     </div>
             <div class="cola">
-                        <h4>64 Demons Beaten</h4>
+                        <h4>67 Demons Beaten</h4>
                         <h4>6218 Points</h4>
                         <h4><a href="https://www.youtube.com/watch?v=SnA9a2Bq6fk" target="_blank">#2 anger</a></h4>
                         <h4>4 Members</h4>
