@@ -92,6 +92,10 @@
     padding: 2rem;
     display: inline-block;
 }
+.country-container .meta-container1 {
+    background-color: var(--color-background);
+    color: var(--color-on-background);
+}
 .leaderboard-container1 {
     background-color: var(--color-background);
     color: var(--color-on-background);
