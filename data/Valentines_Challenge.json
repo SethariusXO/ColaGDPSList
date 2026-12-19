@@ -7,7 +7,7 @@
     "verification": "https://www.youtube.com/watch?v=2G7ACdKkp18",
     "percentToQualify": "100",
     "length": "0m:14s",
-    "enjoyment": "6/10",
+    "enjoyment": "6.13/10",
     "victors": "9",
     "tags": "Short, Timings, Overall",
     "records": [
@@ -21,7 +21,7 @@
             "user": "🇮🇪 [COLA] victor 240",
             "link": "https://youtu.be/DBEeyV3JYos",
             "percent": 100,
-            "cc": 0
+            "cc": "P"
         },
         {
             "user": "Lucas531 170",
@@ -33,7 +33,7 @@
             "user": "🇪🇬 [AFC] Asta 60",
             "link": "https://www.youtube.com/shorts/lvbK0Cws3cg",
             "percent": 100,
-            "cc": 0
+            "cc": "P"
         },
         {
             "user": "🇳🇱 [MEOW] cheesedude 180",
@@ -58,6 +58,12 @@
             "link": "https://www.youtube.com/shorts/jMvEEI5lEHE",
             "percent": 100,
             "cc": "COS"
+        },
+        {
+            "user": "🇬🇧 Strdeh 60",
+            "link": "https://youtu.be/EPOgpjw2pAY?si=5s0Up9x1HgZH_0v-",
+            "percent": 100,
+            "cc": "CBF"
         }
     ]
 }
