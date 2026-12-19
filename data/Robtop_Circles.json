@@ -7,8 +7,8 @@
     "verification": "https://www.youtube.com/watch?v=Gk7kEI-27Pw",
     "percentToQualify": "100",
     "length": "0m:31s",
-    "enjoyment": "7.91/10",
-    "victors": "10",
+    "enjoyment": "7.92/10",
+    "victors": "11",
     "tags": "Medium, Circles, Wave",
     "records": [
         {
@@ -69,6 +69,12 @@
         {
             "user": "🇯🇵 [COLA] Yoink 240",
             "link": "https://www.youtube.com/watch?v=nqq-pfC5h9Q",
+            "percent": 100,
+            "cc": "CBF"
+        },
+        {
+            "user": "🇬🇧 Strdeh 60",
+            "link": "https://youtu.be/yos1YQpyX9k?si=X9r4cjcySh3i_iO9",
             "percent": 100,
             "cc": "CBF"
         }
