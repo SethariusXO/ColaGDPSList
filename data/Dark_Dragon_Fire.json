@@ -7,8 +7,8 @@
     "verification": "https://www.youtube.com/watch?v=CGkWG4mlPTQ",
     "percentToQualify": 100,
     "length": "0m:18s",
-    "enjoyment": "5.87/10",
-    "victors": "8",
+    "enjoyment": "6.06/10",
+    "victors": "12",
     "tags": "Short, Fast Paced, Wave",
         "records": [
             {
@@ -21,7 +21,7 @@
             "user": "ErrorWinters 240",
             "link": "https://www.youtube.com/watch?v=mlFp9TcDHgg",
             "percent": 100,
-            "cc": "P"
+            "cc": "COS"
             },
             {
                 "user": "DavidShaft 240",
@@ -33,7 +33,7 @@
                 "user": "Lucas531 170",
                 "link": "https://www.youtube.com/watch?v=SH1r9vvtZyY&list=PLMBv-prjuyciloFUcK77Ac60wnUGuqVCe&index=2",
                 "percent": 100,
-                "cc": "P"
+                "cc": "CBF"
             },
             {
                 "user": "vecspi 60",
@@ -76,6 +76,12 @@
                 "link": "https://youtu.be/3y-B8Wn0dBE",
                 "percent": 100,
                 "cc": "CBF"
-         }
+         },
+            {
+            "user": "🇬🇧 Strdeh 60",
+            "link": "https://youtu.be/yos1YQpyX9k?si=X9r4cjcySh3i_iO9",
+            "percent": 100,
+            "cc": "CBF"
+        }
     ]
 }
