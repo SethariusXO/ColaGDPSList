@@ -40,7 +40,7 @@ export default {
                         <h4>78 Demons Beaten</h4>
                         <h4>7721 Points</h4>
                         <h4><a href="https://medal.tv/games/geometry-dash/clips/nmZCr1DMLwsLLyrAK?invite=cr-MSw2VUwsODE1Njc4OTQz" target="_blank">#1 My Inner Hatred</a></h4>
-                        <h4>1 Member</h4>
+                        <h4>2 Members</h4>
                     </div>
             <div class="cola">
                         <h4>67 Demons Beaten</h4>
